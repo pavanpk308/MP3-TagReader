@@ -338,4 +338,3 @@ The MP3 Tag Reader and Editor project demonstrates practical implementation of C
 It provides functionality to read and modify ID3v2.3 metadata without changing the actual MP3 audio data.
 
 The project helps develop a better understanding of file formats, metadata structures, and low-level file manipulation using C.
-
